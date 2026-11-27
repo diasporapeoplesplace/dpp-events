@@ -2533,11 +2533,12 @@
     "community": "Latine",
     "type": "Market & pop-up",
     "price": "Free",
-    "desc": "A Sunday morning mini market with indie vendors, books and coffee from Spinboy Coffee, supporting local independent businesses.",
+    "desc": "A first Sunday morning pop-up with Spinboy Coffee, indie vendors and books, supporting local independent businesses.",
     "host": "LibroMobile",
     "instagram": "libromobile",
     "link": "https://www.libromobile.com/event-details/spinboy-coffee",
-    "flyer": "2026-12-06_libromobile-mini-market.jpg"
+    "flyer": "2026-12-06_libromobile-mini-market.jpg",
+    "recurring": "Every 1st Sunday"
   },
   {
     "name": "Pilates Night Out",
