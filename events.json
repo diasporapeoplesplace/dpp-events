@@ -2351,6 +2351,22 @@
     "flyer": "2026-11-29_yoga-for-palestine.jpg"
   },
   {
+    "name": "Afghan Friendsgiving",
+    "date": "2026-11-29",
+    "start": "5:00 PM",
+    "end": "7:30 PM",
+    "venue": "Scribble Community, 5541 York Blvd",
+    "area": "Highland Park",
+    "community": "Afghan",
+    "type": "Fundraiser, Dinner",
+    "price": "From $55",
+    "desc": "An annual traditional Afghan dinner cooked by Chef Huma Rahmani, who recently arrived in LA from Afghanistan, shared with refugee support partners Miry's List and New Arrival Supper Club.",
+    "host": "Scribble Community x Miry's List x New Arrival Supper Club",
+    "instagram": "",
+    "link": "https://ma.to/event/afghan-friendsgiving-at-scribble-29-nov-2026",
+    "flyer": "2026-11-29_afghan-friendsgiving.jpg"
+  },
+  {
     "name": "Open Call: Cuban and Haitian Revolution",
     "date": "2026-11-30",
     "start": "",
@@ -2541,6 +2557,22 @@
     "spotlight": true
   },
   {
+    "name": "Winter Solstice: Community Celebration & Fundraiser for Tiyya",
+    "date": "2026-12-12",
+    "start": "5:00 PM",
+    "end": "8:00 PM",
+    "venue": "Contact organizer for location",
+    "area": "Los Angeles",
+    "community": "Immigrant solidarity",
+    "type": "Fundraiser, Dinner",
+    "price": "RSVP; end of year pledge",
+    "desc": "An end of year community gathering raising support for The Tiyya Foundation's work with refugee and immigrant families in LA and Orange County. Seatings at 5, 6 and 7 PM.",
+    "host": "Flavors From Afar x The Tiyya Foundation",
+    "instagram": "flavorsfromafar",
+    "link": "https://docs.google.com/forms/d/e/1FAIpQLSfw8r2UMZZW2dbOKiFzv1RWo4MqWYXODTr7dAfUOoEDrhyMIw/viewform",
+    "flyer": "2026-12-12_tiyya-winter-solstice.jpg"
+  },
+  {
     "name": "6th Annual Tuxuunga Indigenous Peoples Day",
     "date": "2026-12-13",
     "start": "11:00 AM",
@@ -2556,6 +2588,38 @@
     "link": "https://stforward.org",
     "flyer": "2026-12-13_tuxuunga-indigenous-peoples-day.jpg",
     "spotlight": true
+  },
+  {
+    "name": "Holiday Mercadito",
+    "date": "2026-12-13",
+    "start": "12:00 PM",
+    "end": "5:00 PM",
+    "venue": "KIPP LA Prep, 2810 Whittier Blvd",
+    "area": "Boyle Heights",
+    "community": "Chicanx, Latine",
+    "type": "Market & pop-up, Family",
+    "price": "Free",
+    "desc": "A holiday market with 32 LA artists and makers selling prints, ceramics, jewelry and apparel, plus food, a DJ and a free family luminarias workshop from 12 to 4.",
+    "host": "Self Help Graphics & Art",
+    "instagram": "selfhelpgraphics",
+    "link": "https://www.eventbrite.com/e/self-help-graphic-arts-holiday-mercadito-tickets-2005479701774",
+    "flyer": "2026-12-13_shg-holiday-mercadito.jpg"
+  },
+  {
+    "name": "Community Wellness Day / Día de Comunidad y Salud",
+    "date": "2026-12-13",
+    "start": "3:00 PM",
+    "end": "6:00 PM",
+    "venue": "Las Fotos Project, 2210 E Cesar E Chavez Ave",
+    "area": "Boyle Heights",
+    "community": "Latine",
+    "type": "Mutual aid",
+    "price": "Free; RSVP or walk in",
+    "desc": "A free family afternoon with a photo booth, art making, a clothing swap, fresh produce, holiday toys and community resources, with Polo's Pantry, Alma Family Services and Girls Today Women Tomorrow.",
+    "host": "Las Fotos Project",
+    "instagram": "lasfotosproject",
+    "link": "https://www.lasfotosproject.org/events/cwd-121326",
+    "flyer": "2026-12-13_las-fotos-wellness-day.jpg"
   },
   {
     "name": "Slam Night: Qualifying Slam #4",
@@ -2581,7 +2645,7 @@
     "venue": "Scribble Community, 5541 York Blvd",
     "area": "Highland Park",
     "community": "Palestinian, Solidarity",
-    "type": "Fundraiser, Market, Music",
+    "type": "Market & pop-up, Fundraiser",
     "price": "",
     "desc": "A celebration of Palestine with artisan goods, art and gifts, food, dancing, oud music, poetry and a choir, raising direct support for individuals and organizations. Hosted by poet Karla Lamb.",
     "host": "Scribble Community",
