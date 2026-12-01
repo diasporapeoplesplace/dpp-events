@@ -2459,7 +2459,8 @@
     "host": "De-ICE LA",
     "instagram": "",
     "link": "",
-    "flyer": "2026-12-04_de-ice-days-of-action.jpg"
+    "flyer": "2026-12-04_de-ice-days-of-action.jpg",
+    "spotlight": true
   },
   {
     "name": "African Craftsmanship Comes to LA by Mo's Crib",
@@ -2778,5 +2779,36 @@
     "host": "UC San Diego Health Refugee & Immigrant Health Unit",
     "instagram": "",
     "flyer": "2027-01-29_doula-training.jpg"
+  },
+  {
+    "name": "Divine Intervention: Palestine Trilogy Screening",
+    "date": "2026-12-17",
+    "start": "7:30 PM",
+    "venue": "The Philosophical Research Society, 3910 Los Feliz Blvd",
+    "area": "Los Angeles",
+    "community": "Palestinian",
+    "type": "Film",
+    "price": "",
+    "desc": "A rare screening of Elia Suleiman's Divine Intervention, the second film in his Palestine trilogy, about everyday Palestinian life, identity and resilience. Presented by PRS's 7th House with Mizna.",
+    "host": "The Philosophical Research Society x Mizna",
+    "instagram": "",
+    "link": "https://ma.to/event/divine-intervention-17-dec-2026-1",
+    "flyer": "2026-12-17_divine-intervention-screening.jpg"
+  },
+  {
+    "name": "Booksellers Club Quarterly Meeting",
+    "date": "2027-01-24",
+    "start": "4:00 PM",
+    "end": "5:30 PM",
+    "venue": "Blackbird Books & Coffee, 7971 Talbert Ave, Suite 102, Huntington Beach",
+    "area": "Orange County",
+    "community": "Pan-diaspora",
+    "type": "Networking, Books",
+    "price": "Free",
+    "desc": "A meetup for Orange County indie bookstores, independent authors and publishers, and pop-up book vendors to swap tips on sourcing books and promoting authors. RSVP required.",
+    "host": "LibroMobile",
+    "instagram": "libromobile",
+    "link": "https://www.libromobile.com/event-details/booksellers-club-quarterly-meeting-1",
+    "flyer": "2027-01-24_libromobile-booksellers-club.jpg"
   }
 ]
