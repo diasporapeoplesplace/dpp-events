@@ -27,6 +27,7 @@ When an event has no flyer, only a listing with a photo, use that photo as the i
 
 Venue default photos (added Dec 3, 2026, per Soha): when an event at one of these venues has no flyer or photo of its own, copy the venue's default image to the event's flyer file name instead of making a name card.
 - Blackbird Books & Coffee (Huntington Beach): `flyers/default_blackbird-books-coffee.jpg`
+- Lopez Urban Farm (Pomona): `flyers/default_lopez-urban-farm.jpg` (Soha chose this banner on purpose; use it as is)
 
 When neither a flyer nor a photo can be downloaded (the proxy often blocks MATO, Squarespace, Wix and Eventbrite image hosts), make a DPP name card in the same style as `flyers/template_name-card.jpg`. Only put details on the card that the page states, and never write "FREE" unless the page says so. In the report, list every new name card with its event link so Soha can grab the flyer or photo.
 
