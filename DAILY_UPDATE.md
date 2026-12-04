@@ -57,7 +57,20 @@ Only add an event you actually saw on a page you opened. Never guess a date.
 - Look at the result before saving, and keep the whole flyer.
 - Re-check all upcoming flyers already in `flyers/` too, and fix any that still show these elements.
 
-## 6. Ship it
+## 6. TPM pitch list (added Dec 3, 2026, per Soha)
+
+Every run that adds events also updates the Google Sheet "TPM Pitch List" (id `1Oe-Pg4ZMyNtL_bh5eKAy6JyD6L1gaE5P4V6_wygVIBE`, tab `Pitch List`). It lists hosts Soha can pitch on bringing The Peoples Marketplace (TPM) or a few vendors to their event.
+
+- For each new event, check if its host belongs on the list. Add hosts that produce screenings, concerts, comedy, poetry nights, fundraisers, festivals, walks, runs or community gatherings, where vendors would add to the event.
+- Leave off hosts that already run their own markets (bazaars, craft fairs, night markets), Zoom or online events, and anything that conflicts with DPP's non-negotiables (alcohol-centered, Zionist ties, Wahhabi or Saudi-backed, events where queerness is the main focus).
+- First read column A (`Pitch List!A:A`). If the host already has a row, leave it alone. Never edit or reorder existing rows, and never touch columns C and D (Reached out, Yes / No), which Soha fills in.
+- Append new hosts with `append_values` on `Pitch List!A1`, four columns:
+  - Name: `Host: Event (Mon D)`
+  - Contact info: IG handle plus a website, ticket link or email from the flyer or page
+  - The last two columns blank
+- In the report, list the hosts added to the pitch list.
+
+## 7. Ship it
 
 - Confirm `events.json` loads as valid JSON.
 - Commit with a short message.
