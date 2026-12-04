@@ -16,8 +16,7 @@
       '<p class="dppe-sub">The best gatherings across Greater LA rooted in liberation, creativity and entrepreneurship.</p>' +
     '</div>' +
     '<a class="sqs-block-button-element sqs-block-button-element--medium sqs-button-element--primary dppe-cta dppe-cta-sm" href="https://instagram.com/diaspora.peoplesplace" target="_blank" rel="noopener">Send us your flyer ↗</a></div>' +
-    '<aside class="dppe-give" aria-label="Support this calendar"><p class="dppe-give-text"><b>Updated daily.</b> This calendar is free and run by volunteers. Keep it going for $5/mo.</p>' +
-      '<a class="sqs-block-button-element sqs-block-button-element--medium sqs-button-element--primary dppe-cta" href="https://givebutter.com/dpp-calendar?amount=5&amp;frequency=monthly" target="_blank" rel="noopener">Give monthly</a></aside>' +
+    '<p class="dppe-give"><b>Updated daily.</b> This calendar is free and run by volunteers. <a class="dppe-give-link" href="https://givebutter.com/dpp-calendar?amount=5&amp;frequency=monthly" target="_blank" rel="noopener">Keep it going for $5/mo ↗</a></p>' +
     '<section class="dppe-spot" id="dppe-spot" aria-label="Spotlight events" hidden>' +
       '<div class="dppe-spot-head"><p class="dppe-eyebrow">Spotlight</p>' +
         '<div class="dppe-spot-nav"><button type="button" class="dppe-arrow" id="dppe-prev" aria-label="Previous spotlight">←</button>' +
@@ -58,8 +57,9 @@
     ":where(.dppe) :where(.dppe-cta:hover){opacity:.85}",
     "#dpp-events .dppe-cta-sm{transform:scale(.85);transform-origin:right bottom}",
     /* monthly giving asks */
-    ".dppe-give{display:flex;gap:16px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 32px;padding:16px 20px;border:1px solid var(--dppe-line);border-left:4px solid var(--dppe-green);background:var(--dppe-soft)}",
-    ".dppe-give-text{margin:0;flex:1 1 320px}",
+    ".dppe-give{margin:-12px 0 32px;font-size:15px;opacity:.9}",
+    "#dpp-events .dppe-give-link{color:inherit;font-weight:700;text-decoration:none;background:var(--dppe-green);color:var(--dppe-ink);padding:1px 6px}",
+    "#dpp-events .dppe-give-link:hover{opacity:.8}",
     ".dppe-give-card{grid-column:1/-1;display:flex;gap:16px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:24px;border:1px solid var(--dppe-line);border-radius:16px;background:var(--dppe-soft)}",
     "#dpp-events .dppe-give-title{margin:0 0 6px;font-size:22px;color:var(--dppe-heading)}",
     ".dppe-give-card p{margin:0;opacity:.85}",
