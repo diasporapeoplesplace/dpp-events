@@ -225,6 +225,17 @@
     '<p>Your $5 a month keeps The Peoples Marketplace and NOCHELLA going, and helps us support our makers.</p></div>' +
     '<a class="sqs-block-button-element sqs-block-button-element--medium sqs-button-element--primary dppe-cta" href="https://givebutter.com/dpp-calendar?amount=5&amp;frequency=monthly" target="_blank" rel="noopener">Give $5 a month</a></aside>';
 
+  /* Closing ask: the #dpp-give Code Block below the calendar on /events. Its words are set here so the three asks on the page work together:
+     top line = updated daily, middle card = what a gift keeps going, closing ask = why it matters and how much to give. */
+  (function syncClosingAsk() {
+    var g = document.getElementById("dpp-give");
+    if (!g) return;
+    var copy = g.querySelector(".dppg-copy");
+    if (copy) copy.innerHTML = '<h2 class="dppg-title">Keep our communities gathering.</h2><p class="dppg-desc">Monthly support lessens our reliance on social media platforms and strengthens our independence, so we can keep showing up for each other. Choose the amount that works for you.</p>';
+    var note = g.querySelector(".dppg-note");
+    if (note) note.textContent = "Every monthly supporter gets this calendar in their inbox every two weeks. Diaspora Peoples Place is a volunteer-run 501(c)(3), so your gift is tax-deductible.";
+  })();
+
   function render() {
     var list = visible();
     var once = list.filter(function (e) { return !e.recurring; });
