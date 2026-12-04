@@ -3283,5 +3283,53 @@
     "instagram": "disconnect.foundation",
     "link": "",
     "flyer": "2027-01-01_disconnect-new-years.jpg"
+  },
+  {
+    "name": "Community Peace Choir",
+    "date": "2026-12-05",
+    "start": "12:00 PM",
+    "end": "1:00 PM",
+    "venue": "Scribble, 5541 York Blvd",
+    "area": "Highland Park",
+    "community": "Pan-diaspora",
+    "type": "Music, Community",
+    "price": "$5-$10",
+    "desc": "Sing with the Community Peace Choir at Scribble in Highland Park.",
+    "host": "Scribble Community",
+    "instagram": "scribble.community",
+    "link": "https://ma.to/event/community-peace-choir-05-dec-2026",
+    "flyer": "2026-12-05_community-peace-choir.jpg"
+  },
+  {
+    "name": "OC Poet Laureate Office Hours",
+    "date": "2026-12-13",
+    "start": "12:00 PM",
+    "end": "2:00 PM",
+    "venue": "LibroMobile Bookstore, 1150 S Bristol St #A3, Santa Ana",
+    "area": "Orange County",
+    "community": "Latine",
+    "type": "Workshop, Literary & poetry",
+    "price": "RSVP",
+    "desc": "Calling all writers and poets: OC Poet Laureate Gustavo Hernández is hosting office hours at LibroMobile.",
+    "host": "LibroMobile",
+    "instagram": "libromobile",
+    "link": "https://www.libromobile.com/event-details/oc-poet-laureate-office-hours-2",
+    "flyer": "2026-12-13_oc-poet-laureate-office-hours.jpg"
+  },
+  {
+    "name": "Saree & Ussama Makdisi: Anti-Palestinianism",
+    "date": "2027-02-23",
+    "start": "7:00 PM",
+    "end": "",
+    "venue": "Book Soup, 8818 Sunset Blvd",
+    "area": "West Hollywood",
+    "community": "Palestinian, Solidarity",
+    "type": "Talk, Books",
+    "price": "RSVP",
+    "desc": "Saree and Ussama Makdisi discuss and sign Anti-Palestinianism, their book naming the long pattern of silencing Palestinian voices and their supporters in the US.",
+    "host": "Book Soup",
+    "instagram": "",
+    "link": "https://booksoup.com/event/2027-02-23/saree-makdisi-ussama-makdish-discuss-sign-anti-palestinianism",
+    "flyer": "2027-02-23_makdisi-anti-palestinianism.jpg"
   }
 ]
