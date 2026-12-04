@@ -99,7 +99,7 @@
     ".dppe-section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 18px;padding-top:8px}",
     "#dpp-events .dppe-section-title{margin:0;font-size:22px;color:var(--dppe-heading)}",
     ".dppe-section-note{font-size:14px;opacity:.7;margin:0}",
-    ".dppe-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px}",
+    ".dppe-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:row dense;gap:28px 20px}",
     ".dppe-tile{display:flex;flex-direction:column;gap:8px;cursor:pointer;outline-offset:4px}",
     ".dppe-art{position:relative;display:block;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:var(--dppe-soft)}",
     ".dppe-nofly{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:22px;background:#272727;color:#efebe1;text-align:left}",
