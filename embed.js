@@ -16,6 +16,8 @@
       '<p class="dppe-sub">The best gatherings across Greater LA rooted in liberation, creativity and entrepreneurship.</p>' +
     '</div>' +
     '<a class="sqs-block-button-element sqs-block-button-element--medium sqs-button-element--primary dppe-cta dppe-cta-sm" href="https://instagram.com/diaspora.peoplesplace" target="_blank" rel="noopener">Send us your flyer ↗</a></div>' +
+    '<aside class="dppe-give" aria-label="Support this calendar"><p class="dppe-give-text"><b>Updated daily.</b> This calendar is free and run by volunteers. Keep it going for $5/mo.</p>' +
+      '<a class="sqs-block-button-element sqs-block-button-element--medium sqs-button-element--primary dppe-cta" href="https://givebutter.com/dpp-calendar?amount=5&amp;frequency=monthly" target="_blank" rel="noopener">Give monthly</a></aside>' +
     '<section class="dppe-spot" id="dppe-spot" aria-label="Spotlight events" hidden>' +
       '<div class="dppe-spot-head"><p class="dppe-eyebrow">Spotlight</p>' +
         '<div class="dppe-spot-nav"><button type="button" class="dppe-arrow" id="dppe-prev" aria-label="Previous spotlight">←</button>' +
@@ -55,6 +57,12 @@
     ":where(.dppe) :where(.dppe-cta){display:inline-flex;align-items:center;gap:6px;padding:12px 22px;border-radius:999px;background:var(--dppe-accent);color:var(--dppe-on-accent);border:1px solid var(--dppe-accent);text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}",
     ":where(.dppe) :where(.dppe-cta:hover){opacity:.85}",
     "#dpp-events .dppe-cta-sm{transform:scale(.85);transform-origin:right bottom}",
+    /* monthly giving asks */
+    ".dppe-give{display:flex;gap:16px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 32px;padding:16px 20px;border:1px solid var(--dppe-line);border-left:4px solid var(--dppe-green);background:var(--dppe-soft)}",
+    ".dppe-give-text{margin:0;flex:1 1 320px}",
+    ".dppe-give-card{grid-column:1/-1;display:flex;gap:16px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:24px;border:1px solid var(--dppe-line);border-radius:16px;background:var(--dppe-soft)}",
+    "#dpp-events .dppe-give-title{margin:0 0 6px;font-size:22px;color:var(--dppe-heading)}",
+    ".dppe-give-card p{margin:0;opacity:.85}",
     /* spotlight */
     ".dppe-spot{margin:0 0 32px}",
     ".dppe-spot-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}",
@@ -212,6 +220,11 @@
       "</div>";
   }
 
+  var GIVE_CARD = '<aside class="dppe-give-card" aria-label="Get the calendar by email"><div><p class="dppe-eyebrow">Founding monthly supporters</p>' +
+    '<h3 class="dppe-give-title">Get this calendar in your inbox every two weeks.</h3>' +
+    '<p>Give $5 a month and help keep it free for everyone.</p></div>' +
+    '<a class="sqs-block-button-element sqs-block-button-element--medium sqs-button-element--primary dppe-cta" href="https://givebutter.com/dpp-calendar?amount=5&amp;frequency=monthly" target="_blank" rel="noopener">Give $5 a month</a></aside>';
+
   function render() {
     var list = visible();
     var once = list.filter(function (e) { return !e.recurring; });
@@ -220,7 +233,7 @@
     if (!list.length) { $("dppe-list").innerHTML = '<div class="dppe-empty">Nothing matches yet. Check back soon, or send us a flyer on Instagram.</div>'; return; }
     var html = "";
     if (once.length) html += '<section class="dppe-section"><div class="dppe-section-head"><h3 class="dppe-section-title">One-time events</h3><p class="dppe-section-note">' + once.length + "</p></div>" +
-      '<div class="dppe-grid">' + once.map(tile).join("") + "</div></section>";
+      '<div class="dppe-grid">' + once.map(tile).map(function (t, i) { return i === Math.min(8, once.length) - 1 ? t + GIVE_CARD : t; }).join("") + "</div></section>";
     if (rec.length) html += '<section class="dppe-section"><div class="dppe-section-head"><h3 class="dppe-section-title">Recurring &amp; ongoing</h3><p class="dppe-section-note">Weekly gatherings, series and classes</p></div>' +
       '<div class="dppe-grid">' + rec.map(tile).join("") + "</div></section>";
     $("dppe-list").innerHTML = html;
