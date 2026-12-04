@@ -233,7 +233,7 @@
     if (!list.length) { $("dppe-list").innerHTML = '<div class="dppe-empty">Nothing matches yet. Check back soon, or send us a flyer on Instagram.</div>'; return; }
     var html = "";
     if (once.length) html += '<section class="dppe-section"><div class="dppe-section-head"><h3 class="dppe-section-title">One-time events</h3><p class="dppe-section-note">' + once.length + "</p></div>" +
-      '<div class="dppe-grid">' + once.map(tile).map(function (t, i) { return i === Math.min(8, once.length) - 1 ? t + GIVE_CARD : t; }).join("") + "</div></section>";
+      '<div class="dppe-grid">' + once.map(tile).map(function (t, i) { return i === Math.min(Math.round(list.length / 2), once.length) - 1 ? t + GIVE_CARD : t; }).join("") + "</div></section>";
     if (rec.length) html += '<section class="dppe-section"><div class="dppe-section-head"><h3 class="dppe-section-title">Recurring &amp; ongoing</h3><p class="dppe-section-note">Weekly gatherings, series and classes</p></div>' +
       '<div class="dppe-grid">' + rec.map(tile).join("") + "</div></section>";
     $("dppe-list").innerHTML = html;
