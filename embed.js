@@ -332,7 +332,18 @@
     }).filter(function (e) { return e.d; })
       .sort(function (a, b) { return a.d - b.d || minutes(a.start) - minutes(b.start); });
     buildFilters(); renderSpot(); render();
+    openFromHash();
   }
+
+  // Deep link: /events#e=<flyer file name without extension> opens that event's details.
+  function openFromHash() {
+    var m = String(location.hash || "").match(/[#&]e=([^&]+)/); if (!m) return;
+    var key = decodeURIComponent(m[1]).replace(/\.(jpe?g|png|webp)$/i, "").toLowerCase();
+    var hits = events.filter(function (e) { return String(e.flyer || "").replace(/\.(jpe?g|png|webp)$/i, "").toLowerCase() === key; });
+    var t = today(), e = hits.filter(function (x) { return x.dEnd >= t; })[0] || hits[0];
+    if (e) { root.scrollIntoView({ block: "start" }); openEvent(e); }
+  }
+  window.addEventListener("hashchange", openFromHash);
 
   root.querySelectorAll(".dppe-chip").forEach(function (b) {
     b.addEventListener("click", function () {
