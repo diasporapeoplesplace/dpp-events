@@ -2459,8 +2459,7 @@
     "host": "De-ICE LA",
     "instagram": "",
     "link": "",
-    "flyer": "2026-12-04_de-ice-days-of-action.jpg",
-    "spotlight": true
+    "flyer": "2026-12-04_de-ice-days-of-action.jpg"
   },
   {
     "name": "African Craftsmanship Comes to LA by Mo's Crib",
@@ -2894,7 +2893,8 @@
     "host": "For Your Viewing Pleasure (FYVP)",
     "instagram": "foryourviewingpleasure",
     "link": "",
-    "flyer": "2026-12-05_hadaya-holiday-gift-store.jpg"
+    "flyer": "2026-12-05_hadaya-holiday-gift-store.jpg",
+    "spotlight": true
   },
   {
     "name": "Pop-Up for Palestine",
