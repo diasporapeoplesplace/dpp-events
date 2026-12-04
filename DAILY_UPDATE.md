@@ -23,7 +23,9 @@ Spend a few searches looking for new public events in Greater LA from organizers
 
 Then do a host-by-host sweep (added Nov 27, 2026). Go through the past hosts and venues in `events.json` (the `host`, `instagram` and `venue` values), including at least: Midnight Books, Radical Hood Library, Holy Ground / Watermelon Books, La Librería, Self Help Graphics & Art, Las Fotos Project, LibroMobile, Scribble Community (its MATO venue page), Lopez Urban Farm, Da Poetry Lounge, PYM LA-OC-IE, Folk for Falastin, Latino & Muslim Unity, South Asian Network, CASA SGV / Peoples' Café / Memories of El Monte, Arab Cinema Club, Watermelon Pictures, Flavors From Afar / Tiyya, Kiefy Studio / Rawy Films, Sacred Path, and any host added since. For each, open their website events page and look for them on Eventbrite, Luma, Partiful, Posh and MATO (ma.to). Try Instagram once per run, and if it's blocked, say in the report which hosts post only on IG. Running this sweep through two parallel subagents works well.
 
-When a flyer image can't be downloaded (the proxy often blocks MATO, Squarespace, Wix and Eventbrite image hosts), make a DPP name card in the same style as `flyers/2026-12-05_in-todo-bipoc-craft-fair.jpg` and say so in the report.
+When an event has no flyer, only a listing with a photo, use that photo as the image (added Dec 3, 2026, per Soha). Crop a photo to 4:5 so it fills the card; never crop a real flyer that way.
+
+When neither a flyer nor a photo can be downloaded (the proxy often blocks MATO, Squarespace, Wix and Eventbrite image hosts), make a DPP name card in the same style as `flyers/2027-01-24_libromobile-booksellers-club.jpg`. Only put details on the card that the page states, and never write "FREE" unless the page says so. In the report, list every new name card with its event link so Soha can grab the flyer or photo.
 
 Only add an event you actually saw on a page you opened. Never guess a date.
 
