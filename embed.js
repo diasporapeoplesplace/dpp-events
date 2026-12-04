@@ -222,7 +222,7 @@
 
   var GIVE_CARD = '<aside class="dppe-give-card" aria-label="Get the calendar by email"><div>' +
     '<h3 class="dppe-give-title">Get this calendar in your inbox every two weeks.</h3>' +
-    '<p>Give $5 a month and help keep this page free for everyone.</p></div>' +
+    '<p>Your $5 a month keeps The Peoples Marketplace and NOCHELLA going, and helps us support our makers.</p></div>' +
     '<a class="sqs-block-button-element sqs-block-button-element--medium sqs-button-element--primary dppe-cta" href="https://givebutter.com/dpp-calendar?amount=5&amp;frequency=monthly" target="_blank" rel="noopener">Give $5 a month</a></aside>';
 
   function render() {
