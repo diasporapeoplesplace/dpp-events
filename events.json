@@ -2605,6 +2605,23 @@
     "recurring": "Every 1st Sunday"
   },
   {
+    "name": "Colin Kaepernick: The Perilous Fight",
+    "date": "2026-12-08",
+    "start": "7:00 PM",
+    "end": "",
+    "venue": "Vision Theatre, 3341 W 43rd Pl",
+    "area": "Leimert Park",
+    "community": "African, Solidarity",
+    "type": "Talk, Books",
+    "price": "Tickets (includes a copy of the book)",
+    "desc": "Colin Kaepernick comes to Leimert Park for a community holiday book event and conversation about his memoir, The Perilous Fight. Doors open at 6 PM, and every ticket comes with a copy of the book.",
+    "host": "Malik Books, National Black Bookstore Association & Lore Leimert Park",
+    "instagram": "",
+    "link": "https://www.eventbrite.com/e/colin-kaepernick-live-in-los-angeles-community-holiday-book-event-tickets-2004822426847",
+    "flyer": "2026-12-08_kaepernick-perilous-fight.jpg",
+    "spotlight": true
+  },
+  {
     "name": "Pilates Night Out",
     "date": "2026-12-11",
     "start": "7:00 PM",
@@ -2652,6 +2669,38 @@
     "instagram": "flavorsfromafar",
     "link": "https://docs.google.com/forms/d/e/1FAIpQLSfw8r2UMZZW2dbOKiFzv1RWo4MqWYXODTr7dAfUOoEDrhyMIw/viewform",
     "flyer": "2026-12-12_tiyya-winter-solstice.jpg"
+  },
+  {
+    "name": "Garden Gateway Workshop: Growing in Raised Beds & Containers",
+    "date": "2026-12-12",
+    "start": "9:00 AM",
+    "end": "12:00 PM",
+    "venue": "CSU/Expo Mini Urban Farm, 3990 Bill Robertson Ln",
+    "area": "South LA",
+    "community": "Pan-diaspora",
+    "type": "Workshop, Food",
+    "price": "$7 deposit (returned as a Village Market Place voucher; waivers available)",
+    "desc": "Learn to build raised beds and grow food in containers with Community Services Unlimited, then cook a fresh greens and persimmon salad together. Registered participants get free supplies to take home.",
+    "host": "Community Services Unlimited",
+    "instagram": "csuinc",
+    "link": "https://csuinc.org/event/garden-gateway-workshop-growing-in-raised-beds-and-containers/",
+    "flyer": "2026-12-12_csu-garden-gateway.jpg"
+  },
+  {
+    "name": "Sovern LA Holiday Market & Fundraiser",
+    "date": "2026-12-12",
+    "start": "12:00 PM",
+    "end": "5:00 PM",
+    "venue": "Sovern LA, 5757 W Adams Blvd",
+    "area": "South LA",
+    "community": "Pan-diaspora",
+    "type": "Market & pop-up, Fundraiser",
+    "price": "$10 suggested donation",
+    "desc": "Shop handmade gifts from local makers at the annual holiday market and fundraiser for Sovern, a West Adams healing arts space serving Black and Indigenous women and people of color. Chai and coffee will be on hand.",
+    "host": "Sovern LA",
+    "instagram": "",
+    "link": "https://www.sovern.la/events/sweatandsugar-l8yht-768f3-6axhs",
+    "flyer": "2026-12-12_sovern-holiday-market.jpg"
   },
   {
     "name": "6th Annual Tuxuunga Indigenous Peoples Day",
