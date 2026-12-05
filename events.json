@@ -2990,7 +2990,8 @@
     "host": "Silk Road Revival, Astralab & Holy Ground",
     "instagram": "holyground.us",
     "link": "https://bit.ly/SRRBazaar26",
-    "flyer": "2026-12-06_cultural-holiday-bazaar.jpg"
+    "flyer": "2026-12-06_cultural-holiday-bazaar.jpg",
+    "spotlight": true
   },
   {
     "name": "Brunch for a Cause",
