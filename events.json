@@ -3445,5 +3445,37 @@
     "instagram": "scribble.community",
     "link": "https://ma.to/event/holiday-cards-mahjong-at-scribble-13-dec-2026",
     "flyer": "2026-12-13_scribble-holiday-cards-mahjong.jpg"
+  },
+  {
+    "name": "Holiday Sook at Maydan Market",
+    "date": "2026-12-20",
+    "start": "11:00 AM",
+    "end": "4:00 PM",
+    "venue": "Maydan Market, 4301 W Jefferson Blvd",
+    "area": "Los Angeles",
+    "community": "Pan-SWANA",
+    "type": "Market & pop-up, Food",
+    "price": "Free",
+    "desc": "A holiday market for the MENA community of makers, with handmade goods, art, holiday gifts, food vendors and live music. Shop small with vendors like Skaf's Sweets, Fooris Organic Persian Pastries, Daramel and SANAD Collective.",
+    "host": "Maydan Market",
+    "instagram": "",
+    "link": "https://www.eventbrite.com/e/holiday-sook-at-maydan-market-tickets-2005719854076",
+    "flyer": "2026-12-20_maydan-holiday-sook.jpg"
+  },
+  {
+    "name": "Yalda Night 2026: Persian Poetry, Live Music & Shahnameh Storytelling",
+    "date": "2026-12-20",
+    "start": "3:00 PM",
+    "end": "7:00 PM",
+    "venue": "IMAN Cultural Center, 3376 Motor Ave",
+    "area": "Los Angeles",
+    "community": "Persian/Iranian",
+    "type": "Literary & poetry, Music",
+    "price": "",
+    "desc": "Celebrate the longest night of the year with Hafez readings, the story of Bijan and Manijeh from the Shahnameh, and live tar, setar and daf. Persian tea, saffron sweets, pomegranates and traditional food round out the evening.",
+    "host": "IMAN Cultural Center",
+    "instagram": "",
+    "link": "https://www.eventbrite.com/e/yalda-night-2026-persian-poetry-live-music-shahnameh-storytelling-tickets-2005062025493",
+    "flyer": "2026-12-20_iman-yalda-night.jpg"
   }
 ]
