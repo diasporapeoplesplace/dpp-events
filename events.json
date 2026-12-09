@@ -3477,5 +3477,53 @@
     "instagram": "",
     "link": "https://ma.to/event/the-time-that-remains-21-jan-2027-1",
     "flyer": "2027-01-21_time-that-remains-screening.jpg"
+  },
+  {
+    "name": "Arabic Women's Choir Initiative: Meet & Greet",
+    "date": "2027-01-24",
+    "start": "6:00 PM",
+    "end": "8:00 PM",
+    "venue": "City of La Palma Recreation & Community Services, 7821 Walker St, La Palma",
+    "area": "Orange County",
+    "community": "Arab",
+    "type": "Music, Community",
+    "price": "Free, RSVP required",
+    "desc": "Arabic-speaking women across LA and Orange County are invited to meet and help form a new Arabic choir led by Maestro Raad Muasher. No singing experience needed, and it is not an audition.",
+    "host": "Razanne Farshoukh",
+    "instagram": "",
+    "link": "https://www.eventbrite.com/e/arabic-womens-choir-initiative-meet-greet-los-angeles-orange-county-tickets-2005211886732",
+    "flyer": "2027-01-24_arabic-womens-choir-meet-greet.jpg"
+  },
+  {
+    "name": "Slam Night",
+    "date": "2027-01-19",
+    "start": "9:00 PM",
+    "end": "11:00 PM",
+    "venue": "The Barbara Morrison Performing Arts Center, 4305 Degnan Blvd, Leimert Park",
+    "area": "South LA",
+    "community": "Pan-diaspora",
+    "type": "Literary & poetry",
+    "price": "Pay at the door",
+    "desc": "Da Poetry Lounge's monthly slam night, held every third Tuesday. Walk up, grab a pillow or a spot on the rug, and hear poets go head to head.",
+    "host": "Da Poetry Lounge",
+    "instagram": "dapoetrylounge_co",
+    "link": "https://dapoetrylounge.com/events/slam-night",
+    "flyer": "2027-01-19_dpl-slam-night.jpg"
+  },
+  {
+    "name": "Slam Night",
+    "date": "2027-02-16",
+    "start": "9:00 PM",
+    "end": "11:00 PM",
+    "venue": "The Barbara Morrison Performing Arts Center, 4305 Degnan Blvd, Leimert Park",
+    "area": "South LA",
+    "community": "Pan-diaspora",
+    "type": "Literary & poetry",
+    "price": "Pay at the door",
+    "desc": "Da Poetry Lounge's monthly slam night, held every third Tuesday. Walk up, grab a pillow or a spot on the rug, and hear poets go head to head.",
+    "host": "Da Poetry Lounge",
+    "instagram": "dapoetrylounge_co",
+    "link": "https://dapoetrylounge.com/events/slam-night",
+    "flyer": "2027-02-16_dpl-slam-night.jpg"
   }
 ]
