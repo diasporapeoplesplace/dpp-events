@@ -21,7 +21,7 @@ Skip any event that is already in `events.json` (same date and same event, even 
 
 Spend a few searches looking for new public events in Greater LA from organizers already on the calendar (the `host` values in `events.json`) and from similar groups. Look at their websites, Eventbrite, Partiful, Luma and venue calendars. Instagram usually blocks automated reading.
 
-Then do a host-by-host sweep (added Nov 27, 2026). Go through the past hosts and venues in `events.json` (the `host`, `instagram` and `venue` values), including at least: Midnight Books, Radical Hood Library, Holy Ground / Watermelon Books, La Librería, Self Help Graphics & Art, Las Fotos Project, LibroMobile, Scribble Community (its MATO venue page), Lopez Urban Farm, Da Poetry Lounge, PYM LA-OC-IE, Folk for Falastin, Latino & Muslim Unity, South Asian Network, CASA SGV / Peoples' Café / Memories of El Monte, Arab Cinema Club, Watermelon Pictures, Flavors From Afar / Tiyya, Kiefy Studio / Rawy Films, Sacred Path, and any host added since. For each, open their website events page and look for them on Eventbrite, Luma, Partiful, Posh and MATO (ma.to). Try Instagram once per run, and if it's blocked, say in the report which hosts post only on IG. Running this sweep through two parallel subagents works well.
+Then do a host-by-host sweep (added Nov 27, 2026). Go through the past hosts and venues in `events.json` (the `host`, `instagram` and `venue` values), including at least: Midnight Books, Radical Hood Library, Holy Ground / Watermelon Books, La Librería, Self Help Graphics & Art, Las Fotos Project, LibroMobile, Scribble Community (its MATO venue page), Lopez Urban Farm, Da Poetry Lounge, PYM LA-OC-IE, Folk for Falastin, Latino & Muslim Unity, South Asian Network, CASA SGV / Peoples' Café / Memories of El Monte, Arab Cinema Club, Watermelon Pictures, Flavors From Afar / Tiyya, Kiefy Studio / Rawy Films, Sacred Path, Mazikaa Enterprise (San Diego, IG @mazikaaenterprise, site mazikaa-enterprise.square.site; listings also appear on San Diego Made Factory's events page and ma.to), and any host added since. For each, open their website events page and look for them on Eventbrite, Luma, Partiful, Posh and MATO (ma.to). Try Instagram once per run, and if it's blocked, say in the report which hosts post only on IG. Running this sweep through two parallel subagents works well.
 
 When an event has no flyer, only a listing with a photo, use that photo as the image (added Dec 3, 2026, per Soha). Crop a photo to 4:5 so it fills the card; never crop a real flyer that way.
 
@@ -34,6 +34,8 @@ When neither a flyer nor a photo can be downloaded (the proxy often blocks MATO,
 Only add an event you actually saw on a page you opened. Never guess a date.
 
 ## 3. Sourcing rules (the founder's)
+
+- Beyond Greater LA (added Dec 12, 2026, per Soha): events outside Greater LA (San Diego, the Bay Area and elsewhere in California) are no longer skipped for location. List them with `"region": "beyond"` and an `area` such as "San Diego" or "Bay Area". They show in their own "Beyond Greater LA" section at the bottom of the events page and stay off the homepage strip. All other rules still apply. Don't spotlight them or add their hosts to the TPM pitch list.
 
 - An event belongs when it relates to creativity, advocacy or liberation in Greater LA, across a wide range of BIPOC and diaspora communities. The calendar should not become a Muslim or Arab echo chamber.
 - Exclude anything that promotes Zionism or its allies. Screen hosts, sponsors, venues and co-presenters.

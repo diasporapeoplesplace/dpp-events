@@ -22,7 +22,7 @@
     .then(function (list) {
       var seen = {};
       var up = list.map(function (e) { e.d = parseDate(e.date); e.dEnd = parseDate(e.until) || e.d; return e; })
-        .filter(function (e) { return e.d && e.d >= today && e.flyer && !e.recurring; })
+        .filter(function (e) { return e.d && e.d >= today && e.flyer && !e.recurring && e.region !== "beyond"; })
         .sort(function (a, b) { return a.d - b.d || minutes(a.start) - minutes(b.start); })
         .filter(function (e) { if (seen[e.flyer]) return false; seen[e.flyer] = 1; return true; })
         .slice(0, SHOW);

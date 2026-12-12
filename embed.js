@@ -238,8 +238,10 @@
 
   function render() {
     var list = visible();
-    var once = list.filter(function (e) { return !e.recurring; });
-    var rec = list.filter(function (e) { return e.recurring; }).sort(function (a, b) { return a.name.localeCompare(b.name); });
+    var local = list.filter(function (e) { return e.region !== "beyond"; });
+    var beyond = list.filter(function (e) { return e.region === "beyond"; });
+    var once = local.filter(function (e) { return !e.recurring; });
+    var rec = local.filter(function (e) { return e.recurring; }).sort(function (a, b) { return a.name.localeCompare(b.name); });
     $("dppe-count").textContent = list.length + (list.length === 1 ? " event" : " events");
     if (!list.length) { $("dppe-list").innerHTML = '<div class="dppe-empty">Nothing matches yet. Check back soon, or send us a flyer on Instagram.</div>'; return; }
     var html = "";
@@ -247,6 +249,8 @@
       '<div class="dppe-grid">' + once.map(tile).map(function (t, i) { return i === Math.min(Math.round(list.length / 2), once.length) - 1 ? t + GIVE_CARD : t; }).join("") + "</div></section>";
     if (rec.length) html += '<section class="dppe-section"><div class="dppe-section-head"><h3 class="dppe-section-title">Recurring &amp; ongoing</h3><p class="dppe-section-note">Weekly gatherings, series and classes</p></div>' +
       '<div class="dppe-grid">' + rec.map(tile).join("") + "</div></section>";
+    if (beyond.length) html += '<section class="dppe-section"><div class="dppe-section-head"><h3 class="dppe-section-title">Beyond Greater LA</h3><p class="dppe-section-note">Worth the trip: San Diego, the Bay Area and beyond</p></div>' +
+      '<div class="dppe-grid">' + beyond.map(tile).join("") + "</div></section>";
     $("dppe-list").innerHTML = html;
   }
 

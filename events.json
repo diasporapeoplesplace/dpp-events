@@ -2827,7 +2827,8 @@
     "desc": "A three-day, in-person training for multilingual members of refugee and immigrant communities to become community doulas. Limited spots, RSVP via the QR code on the flyer.",
     "host": "UC San Diego Health Refugee & Immigrant Health Unit",
     "instagram": "",
-    "flyer": "2027-01-29_doula-training.jpg"
+    "flyer": "2027-01-29_doula-training.jpg",
+    "region": "beyond"
   },
   {
     "name": "Divine Intervention: Palestine Trilogy Screening",
@@ -3643,5 +3644,22 @@
     "instagram": "discotchari",
     "link": "",
     "flyer": "2027-01-16_silk-road-makam-delta.jpg"
+  },
+  {
+    "name": "Tech for Palestine Summit 2027",
+    "date": "2027-01-30",
+    "start": "9:00 AM",
+    "end": "5:00 PM",
+    "venue": "Computer History Museum, Mountain View",
+    "area": "Bay Area",
+    "community": "Palestinian, Solidarity",
+    "type": "Talk, Networking, Market & pop-up",
+    "price": "$80 standard, $160 VIP (early-bird pricing ends Dec 15)",
+    "desc": "Founders, CEOs and leaders from 30+ organizations gather for a full day of talks and networking with founders, investors and builders. There's also a marketplace of values-aligned brands, exhibitors and nonprofits.",
+    "host": "Tech for Palestine",
+    "instagram": "techforpalestine",
+    "link": "",
+    "flyer": "2027-01-30_tech-for-palestine-summit.jpg",
+    "region": "beyond"
   }
 ]
