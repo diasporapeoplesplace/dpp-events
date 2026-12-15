@@ -3724,5 +3724,37 @@
     "instagram": "",
     "link": "https://www.zeffy.com/en-US/ticketing/lula-washington-dance-theatre-presents-2026-kwanzaa-celebration",
     "flyer": "2026-12-29_lula-washington-kwanzaa.jpg"
+  },
+  {
+    "name": "Minaret Winter Jazz Festival: Night 7",
+    "date": "2026-12-17",
+    "start": "7:00 PM",
+    "end": "",
+    "venue": "Scribble, 5541 York Blvd",
+    "area": "Highland Park",
+    "community": "Pan-diaspora",
+    "type": "Music",
+    "price": "$25, all ages",
+    "desc": "The Devin Daniels Quartet opens the night, followed by saxophonist Logan Richardson's blues PEOPLE, a set that explores the blues as a living language of memory and identity.",
+    "host": "Minaret Records at Scribble",
+    "instagram": "minaretrecords",
+    "link": "https://ma.to/event/devin-daniels-quartet-blues-people-17-dec-2026",
+    "flyer": "2026-12-17_minaret-winter-jazz-night7.jpg"
+  },
+  {
+    "name": "Ramadan Bazaar & Community Talent Show",
+    "date": "2027-02-07",
+    "start": "1:00 PM",
+    "end": "5:00 PM",
+    "venue": "Islamic Center of Southern California (back lot), 434 S Vermont Ave",
+    "area": "Los Angeles",
+    "community": "Muslim",
+    "type": "Market & pop-up, Family",
+    "price": "Suggested donation $10",
+    "desc": "Shop local makers and enjoy a community talent show ahead of Ramadan. Apply to vend, perform or volunteer at the link by January 21.",
+    "host": "Islamic Center of Southern California x Diaspora Peoples Place",
+    "instagram": "",
+    "link": "https://diasporapeoplesplace.org/icscbazaar",
+    "flyer": "2027-02-07_icsc-ramadan-bazaar.jpg"
   }
 ]
