@@ -2810,7 +2810,7 @@
     "desc": "Food, music, poetry, and an artisan Palestinian market to support families in Gaza this winter, benefiting HEAL Palestine.",
     "host": "Reyn Storm with Scribble Community",
     "instagram": "reynstormm_",
-    "link": "",
+    "link": "https://ma.to/event/benefit-for-gaza-seeds-of-sumud-19-dec-2026",
     "flyer": "2026-12-19_benefit-for-gaza-seeds-of-sumud.jpg",
     "spotlight": true
   },
@@ -3692,5 +3692,37 @@
     "instagram": "scribble.community",
     "link": "https://ma.to/event/backseat-babies-family-holiday-swap-19-dec-2026",
     "flyer": "2026-12-19_backseat-babies-holiday-swap.jpg"
+  },
+  {
+    "name": "The Black West and Kwanzaa: Kwanzaa Celebration 2026",
+    "date": "2026-12-27",
+    "start": "3:00 PM",
+    "end": "5:00 PM",
+    "venue": "African American Cultural Center, 4321 Atlantic Ave, Long Beach",
+    "area": "Long Beach",
+    "community": "Black",
+    "type": "Culture, Community",
+    "price": "$15, includes a Taste of Kwanzaa",
+    "desc": "Celebrate Kwanzaa and the agricultural heritage of Black Americans in the West, with a look at how land, culture and community connect across generations. Your ticket includes a Taste of Kwanzaa by The Cultured Soul Kitchen.",
+    "host": "African American Cultural Center of Long Beach",
+    "instagram": "",
+    "link": "https://www.eventbrite.com/e/aacclb-kwanzaa-celebration-2026-tickets-2004086463561",
+    "flyer": "2026-12-27_aacclb-kwanzaa.jpg"
+  },
+  {
+    "name": "Lula Washington Dance Theatre: Kwanzaa Celebration 2026",
+    "date": "2026-12-29",
+    "start": "6:00 PM",
+    "end": "",
+    "venue": "Vision Theatre, Leimert Park",
+    "area": "Leimert Park",
+    "community": "Black",
+    "type": "Fundraiser, Music & dance, Culture",
+    "price": "",
+    "desc": "A one-night fundraiser closing the dance company's 46th anniversary year, with new works, guest performances and a finale with live drumming.",
+    "host": "Lula Washington Dance Theatre",
+    "instagram": "",
+    "link": "https://www.zeffy.com/en-US/ticketing/lula-washington-dance-theatre-presents-2026-kwanzaa-celebration",
+    "flyer": "2026-12-29_lula-washington-kwanzaa.jpg"
   }
 ]
