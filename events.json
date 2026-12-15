@@ -3729,7 +3729,7 @@
     "name": "Minaret Winter Jazz Festival: Night 7",
     "date": "2026-12-17",
     "start": "7:00 PM",
-    "end": "",
+    "end": "9:30 PM",
     "venue": "Scribble, 5541 York Blvd",
     "area": "Highland Park",
     "community": "Pan-diaspora",
@@ -3756,5 +3756,37 @@
     "instagram": "",
     "link": "https://diasporapeoplesplace.org/icscbazaar",
     "flyer": "2027-02-07_icsc-ramadan-bazaar.jpg"
+  },
+  {
+    "name": "Minaret Winter Jazz Festival: Night 6",
+    "date": "2026-12-16",
+    "start": "7:00 PM",
+    "end": "",
+    "venue": "2220 Arts + Archives, 2220 Beverly Blvd, Los Angeles",
+    "area": "Los Angeles",
+    "community": "Black",
+    "type": "Music, Talk",
+    "price": "18+",
+    "desc": "The Pan Afrikan Peoples Arkestra performs, with a panel on jazz and Black poetry led by Samuel Lamontagne and Harmony Holiday.",
+    "host": "Minaret Records",
+    "instagram": "minaretrecords",
+    "link": "https://www.minaretrecords.com/shows",
+    "flyer": "2026-12-17_minaret-winter-jazz-night7.jpg"
+  },
+  {
+    "name": "Poets for Palestine: A Holiday Open Mic",
+    "date": "2026-12-20",
+    "start": "7:00 PM",
+    "end": "11:00 PM",
+    "venue": "Midnight Books, 607 E 4th St",
+    "area": "Downtown LA",
+    "community": "Palestinian, Solidarity",
+    "type": "Literary & poetry, Community",
+    "price": "Small donation encouraged",
+    "desc": "An evening of holiday poetry for Palestine. The open mic is open to all, and poets, writers and singers are welcome to share their words.",
+    "host": "Poets for Palestine LA x Midnight Books",
+    "instagram": "poetsforpalestinela",
+    "link": "",
+    "flyer": "2026-12-20_poets-for-palestine-open-mic.jpg"
   }
 ]

@@ -44,6 +44,7 @@ Only add an event you actually saw on a page you opened. Never guess a date.
 - Exclude events where queerness is the main focus.
 - Exclude any event whose flyer or promo shows nudity (added Nov 20, 2026).
 - Creativity alone isn't enough: an event needs a clear tie to liberation or entrepreneurship (for example a fundraiser for Palestine, or a makers market). Junior High LA's arts events were dropped for this; revisit if they host a fundraiser (added Nov 20, 2026).
+- Exception for music (added Dec 15, 2026, per Soha): include SWANA-related musical events (concerts, festivals, listening nights) even when the tie to liberation or entrepreneurship is thin. All the exclusions above still apply.
 
 ## 4. Listing format
 
