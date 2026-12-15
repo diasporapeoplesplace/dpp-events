@@ -3514,22 +3514,6 @@
     "flyer": "2027-02-16_dpl-slam-night.jpg"
   },
   {
-    "name": "Minaret Winter Jazz Festival: Night 1",
-    "date": "2026-12-11",
-    "start": "8:00 PM",
-    "end": "",
-    "venue": "The World Stage, 4321 Degnan Blvd, Los Angeles",
-    "area": "Leimert Park",
-    "community": "Pan-diaspora",
-    "type": "Music",
-    "price": "All ages",
-    "desc": "Minaret Records opens its Winter Jazz Festival with the Billy Childs Electric Band and a set from Zekkereya El-Magharbel and Kweku Sumbry at Leimert Park's World Stage.",
-    "host": "Minaret Records",
-    "instagram": "minaretrecords",
-    "link": "",
-    "flyer": "2026-12-11_minaret-winter-jazz-night1.jpg"
-  },
-  {
     "name": "Braids Against Raids",
     "date": "2026-12-12",
     "start": "12:00 PM",
@@ -3726,20 +3710,21 @@
     "flyer": "2026-12-29_lula-washington-kwanzaa.jpg"
   },
   {
-    "name": "Minaret Winter Jazz Festival: Night 7",
-    "date": "2026-12-17",
+    "name": "Minaret Winter Jazz Festival",
+    "date": "2026-12-11",
+    "until": "2026-12-18",
     "start": "7:00 PM",
-    "end": "9:30 PM",
-    "venue": "Scribble, 5541 York Blvd",
-    "area": "Highland Park",
+    "end": "",
+    "venue": "Scribble, 2220 Arts + Archives and Lodge Room (venue changes nightly)",
+    "area": "Los Angeles",
     "community": "Pan-diaspora",
     "type": "Music",
-    "price": "$25, all ages",
-    "desc": "The Devin Daniels Quartet opens the night, followed by saxophonist Logan Richardson's blues PEOPLE, a set that explores the blues as a living language of memory and identity.",
-    "host": "Minaret Records at Scribble",
+    "price": "Ages and tickets vary by night",
+    "desc": "Still to come: Tue 12/15 at Scribble, Purple Gums and Miguel Atwood-Ferguson & Jesse Gilbert; Wed 12/16 at 2220 Arts + Archives (18+), Pan Afrikan Peoples Arkestra and a panel on jazz and Black poetry. Thu 12/17 at Scribble, Logan Richardson blues PEOPLE and Devin Daniels Quartet; Fri 12/18 at Lodge Room, KNOWER and Sam Gendel & Sam Wilkes.",
+    "host": "Minaret Records",
     "instagram": "minaretrecords",
-    "link": "https://ma.to/event/devin-daniels-quartet-blues-people-17-dec-2026",
-    "flyer": "2026-12-17_minaret-winter-jazz-night7.jpg"
+    "link": "https://www.minaretrecords.com/shows",
+    "flyer": "2026-12-11_minaret-winter-jazz-festival.jpg"
   },
   {
     "name": "Ramadan Bazaar & Community Talent Show",
@@ -3756,22 +3741,6 @@
     "instagram": "",
     "link": "https://diasporapeoplesplace.org/icscbazaar",
     "flyer": "2027-02-07_icsc-ramadan-bazaar.jpg"
-  },
-  {
-    "name": "Minaret Winter Jazz Festival: Night 6",
-    "date": "2026-12-16",
-    "start": "7:00 PM",
-    "end": "",
-    "venue": "2220 Arts + Archives, 2220 Beverly Blvd, Los Angeles",
-    "area": "Los Angeles",
-    "community": "Black",
-    "type": "Music, Talk",
-    "price": "18+",
-    "desc": "The Pan Afrikan Peoples Arkestra performs, with a panel on jazz and Black poetry led by Samuel Lamontagne and Harmony Holiday.",
-    "host": "Minaret Records",
-    "instagram": "minaretrecords",
-    "link": "https://www.minaretrecords.com/shows",
-    "flyer": "2026-12-17_minaret-winter-jazz-night7.jpg"
   },
   {
     "name": "Poets for Palestine: A Holiday Open Mic",
