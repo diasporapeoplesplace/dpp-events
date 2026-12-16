@@ -3742,5 +3742,37 @@
     "instagram": "poetsforpalestinela",
     "link": "",
     "flyer": "2026-12-20_poets-for-palestine-open-mic.jpg"
+  },
+  {
+    "name": "Long Beach Martin Luther King, Jr. Parade & Celebration",
+    "date": "2027-01-16",
+    "start": "10:00 AM",
+    "end": "5:00 PM",
+    "venue": "Parade: Martin Luther King, Jr. Ave & Anaheim St · Celebration: Martin Luther King Jr. Park, 1950 Lemon Ave, Long Beach",
+    "area": "Long Beach",
+    "community": "Black",
+    "type": "Festival, Culture",
+    "price": "",
+    "desc": "Long Beach's 39th annual parade honoring Dr. King starts at 10 AM, followed by a park celebration from noon to 5 PM. Expect a live main stage, an MLK exhibit, a poetry contest, a kid zone, and food and merchandise vendors.",
+    "host": "City of Long Beach & Office of Councilwoman Dr. Suely Saro",
+    "instagram": "",
+    "link": "https://longbeach.gov/press-releases/save-the-date-long-beachs-39th-annual-martin-luther-king-jr.-parade-and-celebration-returns-jan.-16-2027/",
+    "flyer": "2027-01-16_long-beach-mlk-parade.jpg"
+  },
+  {
+    "name": "Earn Your Leisure LIVE in Los Angeles",
+    "date": "2027-01-29",
+    "start": "7:00 PM",
+    "end": "",
+    "venue": "The Miracle Theater, 226 S Market St, Inglewood",
+    "area": "Los Angeles",
+    "community": "Black",
+    "type": "Talk, Books",
+    "price": "Ticketed, includes a copy of the book",
+    "desc": "Rashad Bilal and Troy Millings of Earn Your Leisure talk about their new book, Get Rich From Relationships, with a special guest moderator. Doors open at 6 PM.",
+    "host": "Malik Books",
+    "instagram": "",
+    "link": "https://malikbooks.com/events-1",
+    "flyer": "2027-01-29_earn-your-leisure-live.jpg"
   }
 ]
