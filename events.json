@@ -3824,5 +3824,37 @@
     "link": "https://mazikaa-enterprise.square.site/",
     "flyer": "2027-01-17_mazikaa-the-last-neighborhood.jpg",
     "region": "beyond"
+  },
+  {
+    "name": "Donation Based Community Clinic",
+    "date": "2026-12-20",
+    "start": "10:00 AM",
+    "end": "2:00 PM",
+    "venue": "2001 S Barrington Ave, Ste 116, Los Angeles, CA 90025",
+    "area": "Los Angeles",
+    "community": "Immigrant solidarity",
+    "type": "Wellness, Fundraiser",
+    "price": "Donation based",
+    "desc": "Donation-based acupuncture, cupping, ear seeding and spiritual cleanses, first come, first served, with suggested arrival times of 9:30 AM and 11:30 AM. Ayamluz Wellness gives 50% of proceeds to a pro-immigrant organization.",
+    "host": "Ayamluz Wellness",
+    "instagram": "ayamluzwellness",
+    "link": "",
+    "flyer": "2026-12-20_ayamluz-community-clinic.jpg"
+  },
+  {
+    "name": "Eastalgia New Year 2027: A Multicultural Countdown",
+    "date": "2026-12-31",
+    "start": "9:00 PM",
+    "end": "1:00 AM",
+    "venue": "Casita Hollywood, 1323 Highland Ave, Los Angeles, CA 90028",
+    "area": "Los Angeles",
+    "community": "Pan-SWANA",
+    "type": "Music, Nightlife",
+    "price": "Tickets",
+    "desc": "Eastalgia's first multicultural countdown, ringing in the new year with Arabic, Turkish-Azeri, Afghan, Bollywood, Persian and Top 40 sets and singers selected from the Eastalgia Open Mic.",
+    "host": "Eastalgia Collective",
+    "instagram": "eastalgia",
+    "link": "https://eastalgiacollective.com",
+    "flyer": "2026-12-31_eastalgia-new-year.jpg"
   }
 ]
