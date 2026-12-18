@@ -3856,5 +3856,38 @@
     "instagram": "eastalgia",
     "link": "https://eastalgiacollective.com",
     "flyer": "2026-12-31_eastalgia-new-year.jpg"
+  },
+  {
+    "name": "2026 Annual Posada",
+    "date": "2026-12-19",
+    "start": "5:00 PM",
+    "end": "9:00 PM",
+    "venue": "Midnight Books, 607 E 4th St",
+    "area": "Downtown LA",
+    "community": "Latine, Solidarity",
+    "type": "Community, Family",
+    "price": "$10+ or free tickets (link in bio)",
+    "desc": "Midnight Books' annual all-ages posada closes out the year in community. Grab a $10+ or free ticket through the link in their bio.",
+    "host": "Midnight Books",
+    "instagram": "midnightbooksla",
+    "link": "",
+    "flyer": "2026-12-19_midnight-books-posada.jpg"
+  },
+  {
+    "name": "Art Show and Mural Unveiling with Autumn Guadalupe Louise Gafforio",
+    "date": "2027-01-23",
+    "start": "7:00 PM",
+    "end": "",
+    "venue": "Midnight Books, 607 E 4th St",
+    "area": "Downtown LA",
+    "community": "Palestinian, Solidarity",
+    "type": "Art, Fundraiser",
+    "price": "",
+    "desc": "Autumn Guadalupe Louise Gafforio unveils her new mural with an art sale and live entertainment. 40% of art sale proceeds support families in Palestine, Lebanon and Sudan, and 10% go to CSUN SJP.",
+    "host": "Midnight Books x Autumn Guadalupe Louise Gafforio",
+    "instagram": "midnightbooksla",
+    "link": "",
+    "flyer": "2027-01-23_midnight-books-art-show.jpg",
+    "spotlight": true
   }
 ]
