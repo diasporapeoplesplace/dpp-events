@@ -4063,5 +4063,37 @@
     "instagram": "soundsbysahar",
     "link": "https://www.eventbrite.com/cc/sound-bird-center-4809319",
     "flyer": "2026-12-21_sound-bird-shab-e-yalda.jpg"
+  },
+  {
+    "name": "1 in 2: A Night of Written Work",
+    "date": "2027-01-03",
+    "start": "7:00 PM",
+    "end": "",
+    "venue": "Scribble, 5541 York Blvd",
+    "area": "Highland Park",
+    "community": "Pan-diaspora, Solidarity",
+    "type": "Literary & poetry, Fundraiser",
+    "price": "$12",
+    "desc": "Writers who have survived sexual assault share their writing about resilience and the lives they have built beyond it. Proceeds support Scribble and the East LA Women's Center.",
+    "host": "Scribble Community",
+    "instagram": "scribble.community",
+    "link": "https://ma.to/event/1-in-2-a-night-of-written-work-03-jan-2027",
+    "flyer": "2027-01-03_scribble-1-in-2-written-work.jpg"
+  },
+  {
+    "name": "Arab Legends: Mazzika Orchestra",
+    "date": "2027-01-23",
+    "start": "8:00 PM",
+    "end": "",
+    "venue": "Alex Theatre, 216 N Brand Blvd",
+    "area": "Glendale",
+    "community": "Arab, Pan-SWANA",
+    "type": "Music",
+    "price": "",
+    "desc": "The Mazzika Orchestra, led by Tunisian conductor and violinist Amal Guermazi, brings an evening celebrating the timeless legends of Arabic music to the Alex Theatre. Reserve tickets in advance through the theatre.",
+    "host": "Eden Garden Pasadena x Alex Theatre",
+    "instagram": "",
+    "link": "https://ma.to/event/arab-legends-by-mazzika-orchestra-23-jan-2027",
+    "flyer": "2027-01-23_mazzika-arab-legends.jpg"
   }
 ]
