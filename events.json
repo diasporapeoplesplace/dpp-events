@@ -4376,22 +4376,6 @@
     "recurring": "Every Sunday"
   },
   {
-    "name": "Earn Your Leisure LIVE: Get Rich From Relationships",
-    "date": "2027-01-29",
-    "start": "7:00 PM",
-    "end": "",
-    "venue": "The Historic Miracle Theater, 226 S Market St, Inglewood",
-    "area": "Los Angeles",
-    "community": "Black",
-    "type": "Talk, Books",
-    "price": "Tickets (include the book)",
-    "desc": "Earn Your Leisure founders Rashad Bilal and Troy Millings talk about using relationships to build wealth and professional networks. Doors open at 5 PM, and every ticket includes a copy of their new book.",
-    "host": "Malik Books",
-    "instagram": "",
-    "link": "https://www.eventbrite.com/e/earn-your-leisure-live-in-los-angeles-get-rich-from-relationships-tickets-2005931903321",
-    "flyer": "2027-01-29_earn-your-leisure-live.jpg"
-  },
-  {
     "name": "Together for Palestine",
     "date": "2027-01-31",
     "start": "2:00 PM",
@@ -4406,5 +4390,54 @@
     "instagram": "",
     "link": "",
     "flyer": "2027-01-31_together-for-palestine.jpg"
+  },
+  {
+    "name": "Market for Palestine",
+    "date": "2027-01-09",
+    "start": "2:00 PM",
+    "end": "6:00 PM",
+    "venue": "Untamed Spirits, 3715 Evans St, Los Angeles",
+    "area": "Los Angeles",
+    "community": "Arab, Palestinian, Solidarity",
+    "type": "Market & pop-up, Fundraiser",
+    "price": "$15 tickets",
+    "desc": "A vendor-only market with jewelry, apparel, homemade and baked goods, flash tattoos, chiropractic and acupuncture, with sounds by DJ Mansaf Mama. 100% of ticket proceeds are donated.",
+    "host": "QueerArabs",
+    "instagram": "",
+    "link": "",
+    "flyer": "2027-01-09_market-for-palestine.jpg"
+  },
+  {
+    "name": "Revolutionary Movie Night: People of the Shining Path",
+    "date": "2027-01-22",
+    "start": "6:00 PM",
+    "end": "",
+    "venue": "Midnight Books, 607 E 4th St",
+    "area": "Downtown LA",
+    "community": "Latine, Solidarity",
+    "type": "Film, Talk",
+    "price": "",
+    "desc": "Los Angeles Revolutionary Youth screens a film about the People's War in Peru, followed by a discussion on what working people in Los Angeles can take from it into the struggle against ICE.",
+    "host": "Los Angeles Revolutionary Youth (LARY) x Midnight Books",
+    "instagram": "",
+    "link": "",
+    "flyer": "2027-01-22_lary-shining-path-movie-night.jpg"
+  },
+  {
+    "name": "Gathered in Unity: Ramadan & Lent Celebration",
+    "date": "2027-02-20",
+    "start": "",
+    "end": "",
+    "venue": "Contact organizer for location",
+    "area": "San Diego",
+    "community": "Arab, Pan-SWANA",
+    "type": "Community, Culture",
+    "price": "",
+    "desc": "House of Palestine, House of Syria and House of Lebanon San Diego come together to celebrate Ramadan and Lent, brought together by the National Arab American Medical Association.",
+    "host": "NAAMA x House of Palestine, House of Syria & House of Lebanon San Diego",
+    "instagram": "",
+    "link": "",
+    "flyer": "2027-02-20_naama-gathered-in-unity.jpg",
+    "region": "beyond"
   }
 ]
