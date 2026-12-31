@@ -2812,7 +2812,8 @@
     "host": "Los Angeles Sentinel, Brotherhood Crusade & Bakewell Media",
     "instagram": "",
     "link": "https://mommypoppins.com/los-angeles-kids/event/events/king-day-parade",
-    "flyer": "2027-01-18_kingdom-day-parade.jpg"
+    "flyer": "2027-01-18_kingdom-day-parade.jpg",
+    "spotlight": true
   },
   {
     "name": "Refugee & Community Doula Training (Cohort 3)",
@@ -4405,7 +4406,8 @@
     "host": "Palestine Foundation",
     "instagram": "",
     "link": "",
-    "flyer": "2027-01-31_together-for-palestine.jpg"
+    "flyer": "2027-01-31_together-for-palestine.jpg",
+    "spotlight": true
   },
   {
     "name": "Market for Palestine",
@@ -4517,5 +4519,24 @@
     "instagram": "",
     "link": "https://www.eventbrite.com/e/mahmoud-darwish-tribute-with-hannah-lillith-assadi-tickets-2004850493796",
     "flyer": "2027-01-23_darwish-tribute-beyond-baroque.jpg"
+  },
+  {
+    "name": "Da Poetry Lounge Open Mic Night",
+    "date": "2027-01-05",
+    "until": "2027-03-30",
+    "start": "9:00 PM",
+    "end": "11:00 PM",
+    "note": "Every Tuesday (Slam Night on 3rd Tuesdays)",
+    "venue": "The Barbara Morrison Performing Arts Center, 4305 Degnan Blvd #101, Leimert Park",
+    "area": "South LA",
+    "community": "Pan-diaspora",
+    "type": "Literary & poetry",
+    "price": "Pay at the door",
+    "desc": "The weekly open mic where every poet's voice finds a home. Walk up to sign up for the stage, and grab a seat on the pillows and rugs until the room fills.",
+    "host": "Da Poetry Lounge",
+    "instagram": "dapoetrylounge_co",
+    "link": "https://www.dapoetrylounge.com/events/open-mic-night",
+    "flyer": "recurring_dpl-open-mic.jpg",
+    "recurring": "Every Tuesday"
   }
 ]
